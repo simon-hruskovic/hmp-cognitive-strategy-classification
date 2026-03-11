@@ -1,0 +1,10 @@
+hsmm_mvpy
+mne>=1.0.0
+xarray>=2023.8.0
+numpy<2
+scipy
+scikit-learn
+seaborn
+matplotlib
+netcdf4
+pandas
