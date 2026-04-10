@@ -86,7 +86,7 @@ Core: [hsmm_mvpy](https://github.com/GWeindel/hsmm_mvpy) by Gabriel Weindel, Lee
 
 ## Context
 
-This analysis was conducted as part of a Research Assistant position at the **Department of Experimental Psychology, Utrecht University** (2022–2024), under supervision of **Leendert van Maanen**. The project explored whether HMP stage patterns could be used as a per-trial cognitive strategy classifier — a novel application that provided feedback on the tool during its development phase.
+This analysis was conducted as part of a research internship position at the **Department of Experimental Psychology, Utrecht University** (2022–2024), under supervision of **Leendert van Maanen**. The project explored whether HMP stage patterns could be used as a per-trial cognitive strategy classifier — a novel application that provided feedback on the tool during its development phase.
 
 ---
 
